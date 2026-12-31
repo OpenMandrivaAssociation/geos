@@ -14,6 +14,7 @@ Url:	https://trac.osgeo.org/geos
 Source0: https://download.osgeo.org/geos/%{name}-%{version}.tar.bz2  
 Source100: geos.rpmlintrc
 BuildRequires:	cmake >= 3.15
+BuildRequires:	make
 
 %description
 The GEOS library provides topological operators and simple spatial constructs:
